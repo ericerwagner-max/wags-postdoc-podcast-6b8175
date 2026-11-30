@@ -13,6 +13,33 @@
 <itunes:summary>A weekly two-host walk through Eric Wagner's upper-extremity research-idea slate — for each idea, a brief summary of the current literature, why the idea is novel, and how it would contribute to the field. Generated from the Wags Postdoc agent's weekly report. Companion to the Tutor literature podcast.</itunes:summary>
 <itunes:category text="Science"><itunes:category text="Medicine"/></itunes:category>
 <item>
+<title>Research Ideas — 2026-11-30</title>
+<itunes:author>Eric R. Wagner, MD, MSc</itunes:author>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="false">2026-11-30 Research Ideas.m4a</guid>
+<itunes:duration>26:28</itunes:duration>
+<itunes:image href="https://ericerwagner-max.github.io/wags-postdoc-podcast-6b8175/cover.png"/>
+<description>Wags Postdoc, Research Ideas, 2026-11-30
+Eleven gap-justified research ideas from the week's upper-extremity literature (2026-11-23 → 2026-11-30): four clinical studies, three systematic reviews, two database studies and two national incidence studies. Every gap is backed by a live PubMed query and hit count; the full report logs all 109 queries.
+The theme: the block that predicts the release, the bone the CT already measured, and the nutrition nobody pooled.
+Top pick: the first systematic review of opportunistic and calibrated CT bone density of the shoulder. This week's Tutor digest carried the Arthrex validation paper tying phantomless CT density to the mechanical strength of resected humeral heads. Behind it sit more than twenty shoulder CT-density studies (validation against DXA, FRAX, intraoperative feel and mechanics; normative values; glenoid loosening, stemless conversion and acromial stress fracture as outcomes) and no review of the measurement (190 broad and 24 arthroplasty-specific primary records; 18 and 32 review-filter hits, none on the measurement).
+Top clinical pick: does the pectoralis minor block predict the pectoralis minor release? Eric's 203-patient ultrasound-guided diagnostic-block cohort and the arthroscopic release cohort have never been joined; the scalene literature has the predictor study, the 2026 block meta-analysis asks for a predictive framework, and five searches (56, 25, 23, 25 and 16 records) found no block-to-release correlation anywhere.
+ The slate
+Clinical
+1. How much of the baseplate touches bone? Achieved baseplate seating versus planning-predicted seating, radiolucency and two-year outcome in the Emory reverse geometry cohort
+2. Does the index predict the transfer? External validation of the combined critical-shoulder-angle and acromiohumeral-interval pseudoparalysis index, and its value after lower trapezius transfer
+3. Does the block predict the release? Pectoralis minor diagnostic block response as a predictor of outcome after arthroscopic pectoralis minor release and plexus neurolysis ⭐ top clinical pick
+4. After the TFCC, the scapholunate: a blinded video panel for Geissler, EWAS and the scaphoid 3D test, using the division's TFCC reliability design
+Systematic reviews
+5. Does the patient have enough reserve to heal? Nutritional status and retear, function and complications after rotator cuff repair (five primary studies, an arthroplasty meta-analysis beside them, nothing on the cuff)
+6. The bone the CT already measured: opportunistic and calibrated CT bone density of the shoulder ⭐ top pick
+7. Can the MRI be the CT? Diagnostic accuracy of CT-like MRI against CT in the shoulder (borderline: a 2023 musculoskeletal-wide review exists; no shoulder-specific pooling)
+Database
+8. The nerve that lost its cushion: GLP-1 receptor agonist exposure and rapid weight loss as risk factors for neurogenic TOS, brachial plexopathy and decompression surgery (PearlDiver + TriNetX)
+9. The stiff wrist after the plate: US </description>
+<enclosure url="https://ericerwagner-max.github.io/wags-postdoc-podcast-6b8175/2026-11-30%20Research%20Ideas.m4a" length="6629274" type="audio/x-m4a"/>
+</item>
+<item>
 <title>Research Ideas — 2026-11-23</title>
 <itunes:author>Eric R. Wagner, MD, MSc</itunes:author>
 <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
