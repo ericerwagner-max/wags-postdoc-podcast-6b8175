@@ -13,6 +13,37 @@
 <itunes:summary>A weekly two-host walk through Eric Wagner's upper-extremity research-idea slate — for each idea, a brief summary of the current literature, why the idea is novel, and how it would contribute to the field. Generated from the Wags Postdoc agent's weekly report. Companion to the Tutor literature podcast.</itunes:summary>
 <itunes:category text="Science"><itunes:category text="Medicine"/></itunes:category>
 <item>
+<title>Research Ideas — 2026-12-14</title>
+<itunes:author>Eric R. Wagner, MD, MSc</itunes:author>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="false">2026-12-14 Research Ideas.m4a</guid>
+<itunes:duration>17:15</itunes:duration>
+<itunes:image href="https://ericerwagner-max.github.io/wags-postdoc-podcast-6b8175/cover.png"/>
+<description>Wags Postdoc, Research Ideas, 2026-12-14
+Eight gap-justified research ideas from live PubMed sweeps of the past one to three weeks (no Tutor digest was new since the 2026-12-12 round): four clinical studies, two systematic reviews, one database study and one national incidence study. Every gap is backed by a live PubMed query and hit count; the full report logs all 90 query rows.
+The theme: the drug, the nerve and the needle.
+Top pick: the hand after the shoulder. Carpal and cubital tunnel syndrome before and after shoulder arthroplasty and cuff surgery now has at least nine primary studies, including a Medicare cohort with 46% more carpal tunnel on the operated side after arthroplasty and this week's 1,874-arthroplasty cohort tying pre-existing distal neuropathy to worse outcomes. The only review covered arthroscopy alone, to August 2021, pooling 91 case-level patients (163 primary records, 36 review-filter hits, none on the question).
+Top clinical pick: losartan after cuff repair, a pilot randomized trial. Six database and institutional cohorts disagree about angiotensin blockade after shoulder surgery, a 2026 review of anti-fibrotic drugs found only observational studies, and no shoulder trial exists (42 and 4 records). The division has already run two methylprednisolone trials.
+ The slate
+Clinical
+1. Fix the hand at the same sitting? Prospective distal-neuropathy screening at shoulder arthroplasty and synchronous versus staged carpal or cubital tunnel release
+2. Losartan after cuff repair: a pilot double-blind randomized trial for stiffness and healing ⭐ top clinical pick
+3. Awake block manipulation or arthroscopic capsular release for the refractory frozen shoulder: a pragmatic comparative cohort
+4. The measured footprint: waste, energy, cost and carbon of wet, dry, finger-trap and procedure-room wrist arthroscopy
+Systematic reviews
+5. Awake manipulation for frozen shoulder: manipulation under nerve root or brachial plexus block versus general anesthesia and other care (about 25 primaries, no review)
+6. The hand after the shoulder: carpal and cubital tunnel syndrome before and after shoulder arthroplasty and cuff surgery ⭐ top pick
+Database
+7. Beyond the bisphosphonate: denosumab and the anabolic agents versus bisphosphonates and revision after cuff repair, plus the osteoporosis treatment gap (PearlDiver + MarketScan)
+Incidence
+8. Is the shoulder a sentinel? Incidence of transthyretin cardiac amyloidosis after cuff repair, biceps rupture and shoulder arthroplasty versus matched controls (TriNetX + MarketScan)
+ Honesty flags stated in the episode
+- Distal neuropathy screening: about 8% prevalence makes the comparison a two- to three-year pilot; nerve studies add cost; the first phase is choice-based.
+- Losartan in normotensive patients is off-label and needs a safety plan and likely a regulatory determination; the cuff-repair volume estimate is not from a verified source.
+- Emory does not currently run an awake block-manipulation pathway; pat</description>
+<enclosure url="https://ericerwagner-max.github.io/wags-postdoc-podcast-6b8175/2026-12-14%20Research%20Ideas.m4a" length="4325859" type="audio/x-m4a"/>
+</item>
+<item>
 <title>Research Ideas — 2026-12-12</title>
 <itunes:author>Eric R. Wagner, MD, MSc</itunes:author>
 <pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
